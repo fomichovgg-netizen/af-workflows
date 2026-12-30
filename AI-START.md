@@ -17,7 +17,7 @@
 3. Inside that directory read README.md, existing AGENTS.md/CLAUDE.md/INSTALL.md,
    skill instructions and license notes before you decide how to use it.
 4. Use only a documented mechanism for this client's skills. Copy a complete
-   skill directory when applicable, including its relative references.
+   skill directory when applicable, including its LICENSE and relative references.
    Respect collisions and never overwrite existing configuration silently.
 5. The available model, number of workers and permissions depend on the runtime.
    Do not claim unavailable tools or completed model training. Never use

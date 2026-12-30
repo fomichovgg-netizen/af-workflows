@@ -6,7 +6,7 @@ Integration recipes and offline verification tools.
 
 ## Download / Скачать
 
-[**Complete pack ZIP**](af-workflows.zip) · 30 source files · [SHA-256](SHA256SUMS)
+[**Complete pack ZIP**](af-workflows.zip) · 31 source files · [SHA-256](SHA256SUMS)
 
 Give the repository URL to ChatGPT, Codex or Claude, and ask it to open
 [AI-START.md](AI-START.md). The archive contains the full folder structure,
